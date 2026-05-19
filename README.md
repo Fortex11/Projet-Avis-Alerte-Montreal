@@ -1,6 +1,6 @@
-# Projet React - Avis et alertes de Montréal
+Projet React - Avis et alertes de Montréal
 
-## Description
+Description
 
 Ce projet consiste à reproduire une application d’avis et alertes de la Ville de Montréal avec React.
 
@@ -10,9 +10,7 @@ L’application permet :
 - de filtrer par arrondissement, sujet et date
 - d’afficher une page détail pour chaque alerte
 
----
-
-## Technologies utilisées
+Technologies utilisées
 
 - React
 - Vite
