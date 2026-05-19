@@ -1,0 +1,45 @@
+.alert-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: rgb(255, 0, 119);
+}
+
+.alert-card h2 {
+  margin-bottom: 10px;
+}
+
+.alert-card a {
+  text-decoration: none;
+  color: black;
+}
+
+.alert-card a:hover {
+  color: #0066cc;
+}
+
+@media (max-width: 768px) {
+
+  .alert-card {
+    padding: 15px;
+  }
+
+}
+
+.alert-card:hover {
+  transform: scale(1.01);
+  transition: 0.2s;
+}
+
+.TextResume {
+    color: black;
+}
+
+.Ville {
+    color: black;
+}
+
+.DateEmission {
+    color: black;
+}
